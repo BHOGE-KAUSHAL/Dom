@@ -1,0 +1,14 @@
+// Dom document object model
+
+// DOM 4 PILLARS
+// # selection of element
+//     - querySelector
+//     - getElementById
+//     - querySelectorAll 
+
+// # changing HTML
+//   - innerContent
+//   - textContent 
+
+// # changing CSS
+// # Event listeners
