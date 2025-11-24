@@ -1,26 +1,22 @@
+var grow =0
 var btn = document.querySelector('button')
-var main = document.querySelector('main')
+var h2 = document.querySelector('h2')
+var inner = document.querySelector('.inner')
 
-var arr =['hey I am kaushal ','Anubhav is handsome','I Drive a car',' I love to swim' , 'js is love']
+btn.addEventListener('click',function(){
 
-btn.addEventListener('click',()=>{
+ btn.style.pointerEvents ='none'
+  var num = 50 + Math.floor(Math.random()*100)
+   var int = setInterval(()=>{
+    grow++;
+    h2.innerHTML = grow+'%'
+    inner.style.width= grow+'%'
+   },num);
 
- var h1 = document.createElement('h1')
-
- var x = Math.random()*70
- var y = Math.random()*70
- var rot = Math.random()*360
- var scl = Math.random()*3
- var a = Math.floor(Math.random()*arr.length)
-
- h1.innerHTML = arr[a]
- 
- h1.style.position='absolute'
- h1.style.left= x+'%'
- h1.style.top= y+'%'
- h1.style.rotate= rot +'deg'
- h1.style.scale = scl 
- main.appendChild(h1)
-
-
+   setTimeout(()=>{
+    clearInterval(int)
+    btn.style.opacity=0.5
+    btn.innerHTML = 'Downloaded'
+    console.log('you file will be Downloaded in',num/10,'seconds');
+   },num*100);
 })
